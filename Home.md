@@ -41,11 +41,7 @@ La mayoría de las fincas producen bien, pero se administran sin información co
 
 | Tablero web | Registro en el celular |
 |:---:|:---:|
-| 
-<img width="1280" height="800" alt="01-web-tablero" src="https://github.com/user-attachments/assets/296ce0b9-0309-4da2-ac0d-ad5fcbc69388" />
-|  
-<img width="390" height="780" alt="08-movil-labor-detalle" src="https://github.com/user-attachments/assets/6540e12b-7a60-47a5-a964-4a9f690e3d55" />
-|
+| <img width="1280" height="800" alt="01-web-tablero" src="https://github.com/user-attachments/assets/21c606ae-53f4-4fd0-a451-97214935208f" /> | <img width="390" height="780" alt="08-movil-labor-detalle" src="https://github.com/user-attachments/assets/7020881f-1813-4be5-a620-567d33e7ba61" /> |
 
 Ver todas las pantallas en [Mockups](Mockups).
 
@@ -76,8 +72,15 @@ Ingresos adicionales: implementación y migración de datos, capacitación, sopo
 | Fase 3 | Mapas, clima, alertas inteligentes y app móvil con trabajo sin conexión |
 | Fase 4 | Analítica predictiva, IoT, imágenes satelitales y agricultura de precisión |
 
+## Equipo
+
+Carlos Burbano · Felipe Jaramillo · Felipe Narvaez · Luis Castillo
+
+Más detalles en [Equipo](Equipo).
+
 ## Navegación
 
 - [Mockups](Mockups)
+- [Equipo](Equipo)
 
 > Las cifras de los mockups y del caso Finca La Esperanza son ilustrativas. No corresponden a datos reales de una finca.
